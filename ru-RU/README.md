@@ -61,10 +61,16 @@ function sayHi() {
 sayHi();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Lydia` и `undefined`
 - B: `Lydia` и `ReferenceError`
 - C: `ReferenceError` и `21`
 - D: `undefined` и `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -92,9 +98,15 @@ for (let i = 0; i < 3; i++) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `0 1 2` и `0 1 2`
 - B: `0 1 2` и `3 3 3`
 - C: `3 3 3` и `0 1 2`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -125,10 +137,16 @@ console.log(shape.diameter());
 console.log(shape.perimeter());
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `20` и `62.83185307179586`
 - B: `20` и `NaN`
 - C: `20` и `63`
 - D: `NaN` и `63`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -153,9 +171,15 @@ console.log(shape.perimeter());
 !'Lydia';
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `1` и `false`
 - B: `false` и `NaN`
 - C: `false` и `false`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -184,10 +208,16 @@ const mouse = {
 };
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `mouse.bird.size`
 - B: `mouse[bird.size]`
 - C: `mouse[bird["size"]]`
 - D: Все варианты валидны
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -218,11 +248,17 @@ c.greeting = 'Hello';
 console.log(d.greeting);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Hello`
 - B: `Hey!`
 - C: `undefined`
 - D: `ReferenceError`
 - E: `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -254,10 +290,16 @@ console.log(a === b);
 console.log(b === c);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `true` `false` `true`
 - B: `false` `false` `true`
 - C: `true` `false` `false`
 - D: `false` `true` `true`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -293,10 +335,16 @@ const freddie = new Chameleon({ newColor: 'purple' });
 freddie.colorChange('orange');
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `orange`
 - B: `purple`
 - C: `green`
 - D: `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -318,9 +366,15 @@ greetign = {}; // Опечатка!
 console.log(greetign);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{}`
 - B: `ReferenceError: greetign is not defined`
 - C: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -351,10 +405,16 @@ function bark() {
 bark.animal = 'dog';
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Ничего, всё в порядке!
 - B: `SyntaxError`. Нельзя добавлять свойства функциям таким способом.
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -386,10 +446,16 @@ Person.getFullName = function () {
 console.log(member.getFullName());
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `TypeError`
 - B: `SyntaxError`
 - C: `Lydia Hallie`
 - D: `undefined` `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -426,10 +492,16 @@ console.log(lydia);
 console.log(sarah);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Person {firstName: "Lydia", lastName: "Hallie"}` и `undefined`
 - B: `Person {firstName: "Lydia", lastName: "Hallie"}` и `Person {firstName: "Sarah", lastName: "Smith"}`
 - C: `Person {firstName: "Lydia", lastName: "Hallie"}` и `{}`
 - D:`Person {firstName: "Lydia", lastName: "Hallie"}` и `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -447,10 +519,16 @@ console.log(sarah);
 
 ###### 13. Назовите три фазы распространения событий
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Цель > Захват > Всплытие
 - B: Всплытие > Цель > Захват
 - C: Цель > Всплытие > Захват
 - D: Захват > Цель > Всплытие
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -468,8 +546,14 @@ console.log(sarah);
 
 ###### 14. Все объекты имеют прототипы
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Да
 - B: Нет
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -493,10 +577,16 @@ function sum(a, b) {
 sum(1, '2');
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `NaN`
 - B: `TypeError`
 - C: `"12"`
 - D: `3`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -521,10 +611,16 @@ console.log(++number);
 console.log(number);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `1` `1` `2`
 - B: `1` `2` `2`
 - C: `0` `2` `2`
 - D: `0` `1` `2`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -563,9 +659,15 @@ const age = 21;
 getPersonInfo`${person} is ${age} years old`;
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Lydia"` `21` `["", " is ", " years old"]`
 - B: `["", " is ", " years old"]` `"Lydia"` `21`
 - C: `"Lydia"` `["", " is ", " years old"]` `21`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -595,9 +697,15 @@ function checkAge(data) {
 checkAge({ age: 18 });
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Ты взрослый!`
 - B: `Ты все еще взрослый.`
 - C: `Хмм.. Кажется, у тебя нет возраста.`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -625,10 +733,16 @@ function getAge(...args) {
 getAge(21);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"number"`
 - B: `"array"`
 - C: `"object"`
 - D: `"NaN"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -654,10 +768,16 @@ function getAge() {
 getAge();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `21`
 - B: `undefined`
 - C: `ReferenceError`
 - D: `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -677,10 +797,16 @@ getAge();
 const sum = eval('10*10+5');
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `105`
 - B: `"105"`
 - C: `TypeError`
 - D: `"10*10+5"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -700,10 +826,16 @@ const sum = eval('10*10+5');
 sessionStorage.setItem('cool_secret', 123);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Всегда, данные не потеряются.
 - B: Пока пользователь не закроет вкладку.
 - C: Пока пользователь не закроет браузер, а не только вкладку.
 - D: Пока пользователь не выключит компьютер.
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -728,10 +860,16 @@ var num = 10;
 console.log(num);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `8`
 - B: `10`
 - C: `SyntaxError`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -759,10 +897,16 @@ set.has('1');
 set.has(1);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `false` `true` `false` `true`
 - B: `false` `true` `true` `true`
 - C: `true` `true` `false` `true`
 - D: `true` `true` `true` `true`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -785,10 +929,16 @@ const obj = { a: 'one', b: 'two', a: 'three' };
 console.log(obj);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ a: "one", b: "two" }`
 - B: `{ b: "two", a: "three" }`
 - C: `{ a: "three", b: "two" }`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -804,9 +954,15 @@ console.log(obj);
 
 ###### 26. Глобальный контекст исполнения создает две вещи: глобальный объект и `this`
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Да
 - B: Нет
 - C: Это зависит от ...
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -829,10 +985,16 @@ for (let i = 1; i < 5; i++) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `1` `2`
 - B: `1` `2` `3`
 - C: `1` `2` `4`
 - D: `1` `3` `4`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -858,10 +1020,16 @@ const name = 'Lydia';
 console.log(name.giveLydiaPizza())
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Just give Lydia pizza already!"`
 - B: `TypeError: not a function`
 - C: `SyntaxError`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -888,10 +1056,16 @@ a[c] = 456;
 console.log(a[b]);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `123`
 - B: `456`
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -921,10 +1095,16 @@ foo();
 baz();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `First` `Second` `Third`
 - B: `First` `Third` `Second`
 - C: `Second` `First` `Third`
 - D: `Second` `Third` `First`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -974,10 +1154,16 @@ WebAPI не может добавлять содержимое в стек ко�
 </div>
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Внешний `div`
 - B: Внутренний `div`
 - C: `button`
 - D: Массив со всеми вложенными элементами
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1001,10 +1187,16 @@ WebAPI не может добавлять содержимое в стек ко�
 </div>
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `p` `div`
 - B: `div` `p`
 - C: `p`
 - D: `div`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1031,10 +1223,16 @@ sayHi.call(person, 21);
 sayHi.bind(person, 21);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `undefined is 21` `Lydia is 21`
 - B: `function` `function`
 - C: `Lydia is 21` `Lydia is 21`
 - D: `Lydia is 21` `function`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1060,10 +1258,16 @@ function sayHi() {
 console.log(typeof sayHi());
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"object"`
 - B: `"number"`
 - C: `"function"`
 - D: `"undefined"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1090,10 +1294,16 @@ new Boolean(false);
 undefined;
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `0`, `''`, `undefined`
 - B: `0`, `new Number(0)`, `''`, `new Boolean(false)`, `undefined`
 - C: `0`, `''`, `new Boolean(false)`, `undefined`
 - D: Все являются "ложными"
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1124,10 +1334,16 @@ undefined;
 console.log(typeof typeof 1);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"number"`
 - B: `"string"`
 - C: `"object"`
 - D: `"undefined"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1150,10 +1366,16 @@ numbers[10] = 11;
 console.log(numbers);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[1, 2, 3, 7 x null, 11]`
 - B: `[1, 2, 3, 11]`
 - C: `[1, 2, 3, 7 x empty, 11]`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1187,10 +1409,16 @@ console.log(numbers);
 })();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `1` `undefined` `2`
 - B: `undefined` `undefined` `undefined`
 - C: `1` `1` `2`
 - D: `1` `undefined` `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1210,10 +1438,16 @@ console.log(numbers);
 
 ###### 39. Всё в JavaScript это...
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: примитив или объект
 - B: функция или объект
 - C: вопрос с подвохом! только объекты
 - D: число или объект
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1242,10 +1476,16 @@ console.log(numbers);
 );
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[0, 1, 2, 3, 1, 2]`
 - B: `[6, 1, 2]`
 - C: `[1, 2, 0, 1, 2, 3]`
 - D: `[1, 2, 6]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1269,10 +1509,16 @@ console.log(numbers);
 !!1;
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `false` `true` `false`
 - B: `false` `false` `true`
 - C: `false` `true` `true`
 - D: `true` `true` `false`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1296,10 +1542,16 @@ console.log(numbers);
 setInterval(() => console.log('Hi'), 1000);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: уникальный id
 - B: указанное количество миллисекунд
 - C: переданную функцию
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1319,10 +1571,16 @@ setInterval(() => console.log('Hi'), 1000);
 [...'Lydia'];
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `["L", "y", "d", "i", "a"]`
 - B: `["Lydia"]`
 - C: `[[], "Lydia"]`
 - D: `[["L", "y", "d", "i", "a"]]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1350,10 +1608,16 @@ console.log(gen.next().value);
 console.log(gen.next().value);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[0, 10], [10, 20]`
 - B: `20, 20`
 - C: `10, 20`
 - D: `0, 10 and 10, 20`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1385,10 +1649,16 @@ const secondPromise = new Promise((res, rej) => {
 Promise.race([firstPromise, secondPromise]).then(res => console.log(res));
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"один"`
 - B: `"два"`
 - C: `"два" "один"`
 - D: `"один" "два"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1412,10 +1682,16 @@ person = null;
 console.log(members);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `null`
 - B: `[null]`
 - C: `[{}]`
 - D: `[{ name: "Lydia" }]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1454,10 +1730,16 @@ for (const item in person) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ name: "Lydia" }, { age: 21 }`
 - B: `"name", "age"`
 - C: `"Lydia", 21`
 - D: `["name", "Lydia"], ["age", 21]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1477,10 +1759,16 @@ for (const item in person) {
 console.log(3 + 4 + '5');
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"345"`
 - B: `"75"`
 - C: `12`
 - D: `"12"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1504,10 +1792,16 @@ console.log(3 + 4 + '5');
 const num = parseInt("7*6", 10);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `42`
 - B: `"42"`
 - C: `7`
 - D: `NaN`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1532,10 +1826,16 @@ const num = parseInt("7*6", 10);
 });
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[]`
 - B: `[null, null, null]`
 - C: `[undefined, undefined, undefined]`
 - D: `[ 3 x empty ]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1567,10 +1867,16 @@ getInfo(person, birthYear);
 console.log(person, birthYear);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ name: "Lydia" }, "1997"`
 - B: `{ name: "Sarah" }, "1998"`
 - C: `{ name: "Lydia" }, "1998"`
 - D: `{ name: "Sarah" }, "1997"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1607,10 +1913,16 @@ function sayHi() {
 sayHi();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `It worked! Hello world!`
 - B: `Oh no an error: undefined`
 - C: `SyntaxError: can only throw Error objects`
 - D: `Oh no an error: Hello world!`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1638,10 +1950,16 @@ const myCar = new Car();
 console.log(myCar.make);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Lamborghini"`
 - B: `"Maserati"`
 - C: `ReferenceError`
 - D: `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1666,10 +1984,16 @@ console.log(typeof x);
 console.log(typeof y);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"undefined", "number"`
 - B: `"number", "number"`
 - C: `"object", "number"`
 - D: `"number", "undefined"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1716,10 +2040,16 @@ delete Dog.prototype.bark;
 pet.bark();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Woof I am Mara"`, `TypeError`
 - B: `"Woof I am Mara"`, `"Woof I am Mara"`
 - C: `"Woof I am Mara"`, `undefined`
 - D: `TypeError`, `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1743,10 +2073,16 @@ const set = new Set([1, 1, 2, 3, 4]);
 console.log(set);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[1, 1, 2, 3, 4]`
 - B: `[1, 2, 3, 4]`
 - C: `{1, 1, 2, 3, 4}`
 - D: `{1, 2, 3, 4}`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1779,10 +2115,16 @@ myCounter += 1;
 console.log(myCounter);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `10`
 - B: `11`
 - C: `Error`
 - D: `NaN`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1808,10 +2150,16 @@ console.log(delete name);
 console.log(delete age);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `false`, `true`
 - B: `"Lydia"`, `21`
 - C: `true`, `true`
 - D: `undefined`, `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1836,10 +2184,16 @@ const [y] = numbers;
 console.log(y);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[[1, 2, 3, 4, 5]]`
 - B: `[1, 2, 3, 4, 5]`
 - C: `1`
 - D: `[1]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1878,10 +2232,16 @@ const admin = { admin: true, ...user };
 console.log(admin);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ admin: true, user: { name: "Lydia", age: 21 } }`
 - B: `{ admin: true, name: "Lydia", age: 21 }`
 - C: `{ admin: true, user: ["Lydia", 21] }`
 - D: `{ admin: true }`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1906,10 +2266,16 @@ console.log(person);
 console.log(Object.keys(person));
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ name: "Lydia", age: 21 }`, `["name", "age"]`
 - B: `{ name: "Lydia", age: 21 }`, `["name"]`
 - C: `{ name: "Lydia"}`, `["name", "age"]`
 - D: `{ name: "Lydia"}`, `["age"]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1938,10 +2304,16 @@ const data = JSON.stringify(settings, ['level', 'health']);
 console.log(data);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"{"level":19, "health":90}"`
 - B: `"{"username": "lydiahallie"}"`
 - C: `"["level", "health"]"`
 - D: `"{"username": "lydiahallie", "level":19, "health":90}"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -1974,10 +2346,16 @@ console.log(num1);
 console.log(num2);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `10`, `10`
 - B: `10`, `11`
 - C: `11`, `11`
 - D: `11`, `12`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2008,10 +2386,16 @@ multiply(value);
 multiply(value);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `20`, `40`, `80`, `160`
 - B: `20`, `40`, `20`, `40`
 - C: `20`, `20`, `20`, `40`
 - D: `NaN`, `NaN`, `20`, `40`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2037,10 +2421,16 @@ multiply(value);
 [1, 2, 3, 4].reduce((x, y) => console.log(x, y));
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `1` `2`, `3` `3` и `6` `4`
 - B: `1` `2`, `2` `3` и `3` `4`
 - C: `1` `undefined`, `2` `undefined`, `3` `undefined` и `4` `undefined`
 - D: `1` `2`, `undefined` `3` и `undefined` `4`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2097,10 +2487,16 @@ class Labrador extends Dog {
 };
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: 1
 - B: 2
 - C: 3
 - D: 4
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2131,10 +2527,16 @@ console.log('running sum.js');
 export const sum = (a, b) => a + b;
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `running index.js`, `running sum.js`, `3`
 - B: `running sum.js`, `running index.js`, `3`
 - C: `running sum.js`, `3`, `running index.js`
 - D: `running index.js`, `undefined`, `running sum.js`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2158,10 +2560,16 @@ console.log(Boolean(false) === Boolean(false))
 console.log(Symbol('foo') === Symbol('foo'))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `true`, `true`, `false`
 - B: `false`, `true`, `false`
 - C: `true`, `false`, `true`
 - D: `true`, `true`, `true`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2183,10 +2591,16 @@ console.log(name.padStart(13))
 console.log(name.padStart(2))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Lydia Hallie"`, `"Lydia Hallie"`
 - B: `"           Lydia Hallie"`, `"  Lydia Hallie"` (`"[13x whitespace]Lydia Hallie"`, `"[2x whitespace]Lydia Hallie"`)
 - C: `" Lydia Hallie"`, `"Lydia Hallie"` (`"[1x whitespace]Lydia Hallie"`, `"Lydia Hallie"`)
 - D: `"Lydia Hallie"`, `"Lyd"`,
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2208,10 +2622,16 @@ console.log(name.padStart(2))
 console.log("🥑" + "💻");
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"🥑💻"`
 - B: `257548`
 - C: Строка, содержащая кодовые обозначения
 - D: Error
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2241,10 +2661,16 @@ console.log(/* 1 */); // Do you love JavaScript?
 console.log(/* 2 */); // JavaScript loves you back ❤️
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `game.next("Yes").value` и `game.next().value`
 - B: `game.next.value("Yes")` и `game.next.value()`
 - C: `game.next().value` и `game.next("Yes").value`
 - D: `game.next.value()` и `game.next.value("Yes")`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2268,10 +2694,16 @@ console.log(/* 2 */); // JavaScript loves you back ❤️
 console.log(String.raw`Hello\nworld`);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Hello world!`
 - B: `Hello` <br />&nbsp; &nbsp; &nbsp;`world`
 - C: `Hello\nworld`
 - D: `Hello\n` <br /> &nbsp; &nbsp; &nbsp;`world`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2308,10 +2740,16 @@ const data = getData();
 console.log(data);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"I made it!"`
 - B: `Promise {<resolved>: "I made it!"}`
 - C: `Promise {<pending>}`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2342,10 +2780,16 @@ const result = addToList('apple', ['banana']);
 console.log(result);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `['apple', 'banana']`
 - B: `2`
 - C: `true`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2374,10 +2818,16 @@ shape.x = 100;
 console.log(shape);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ x: 100, y: 20 }`
 - B: `{ x: 10, y: 20 }`
 - C: `{ x: 100 }`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2403,10 +2853,16 @@ const { firstName: myName } = { firstName: 'Lydia' };
 console.log(firstName);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Lydia"`
 - B: `"myName"`
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2466,8 +2922,14 @@ function sum(a, b) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Да
 - B: Нет
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2505,10 +2967,16 @@ console.log(addFunction(10));
 console.log(addFunction(5 * 2));
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Calculated! 20` `Calculated! 20` `Calculated! 20`
 - B: `Calculated! 20` `From cache! 20` `Calculated! 20`
 - C: `Calculated! 20` `From cache! 20` `From cache! 20`
 - D: `Calculated! 20` `From cache! 20` `Error`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2544,10 +3012,16 @@ for (let item of myLifeSummedUp) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `0` `1` `2` `3` и `"☕"` ` "💻"` `"🍷"` `"🍫"`
 - B: `"☕"` ` "💻"` `"🍷"` `"🍫"` и `"☕"` ` "💻"` `"🍷"` `"🍫"`
 - C: `"☕"` ` "💻"` `"🍷"` `"🍫"` и `0` `1` `2` `3`
 - D:  `0` `1` `2` `3` и `{0: "☕", 1: "💻", 2: "🍷", 3: "🍫"}`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2574,10 +3048,16 @@ const list = [1 + 2, 1 * 2, 1 / 2]
 console.log(list)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `["1 + 2", "1 * 2", "1 / 2"]`
 - B: `["12", 2, 0.5]`
 - C: `[3, 2, 0.5]`
 - D:  `[1, 1, 1]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2603,10 +3083,16 @@ function sayHi(name) {
 console.log(sayHi())
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Hi there, `
 - B: `Hi there, undefined`
 - C: `Hi there, null`
 - D:  `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2646,10 +3132,16 @@ setTimeout(() => {
 }, 0)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"🥑"` и `"😍"`
 - B: `"🥑"` и `"😎"`
 - C: `"😍"` и `"😎"`
 - D: `"😎"` и `"😎"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2679,10 +3171,16 @@ city = 'Amsterdam'
 console.log(person)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ name: "Lydia", age: 21 }`
 - B: `{ name: "Lydia", age: 21, city: "Amsterdam" }`
 - C: `{ name: "Lydia", age: 21, city: undefined }`
 - D: `"Amsterdam"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2718,10 +3216,16 @@ function checkAge(age) {
 console.log(checkAge(21))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Sorry, you're too young."`
 - B: `"Yay! You're old enough!"`
 - C: `ReferenceError`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2743,10 +3247,16 @@ fetch('https://www.website.com/api/user/1')
   .then(res => console.log(res))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Результат метода `fetch`.
 - B: Результат второго вызова метода `fetch`.
 - C: Результат коллбэка в предыдущем `.then()`.
 - D: Всегда будет `undefined`.
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2768,10 +3278,16 @@ function getName(name) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `!!name`
 - B: `name`
 - C: `new Boolean(name)`
 - D: `name.length`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2797,10 +3313,16 @@ function getName(name) {
 console.log('I want pizza'[0])
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"""`
 - B: `"I"`
 - C: `SyntaxError`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2826,10 +3348,16 @@ function sum(num1, num2 = num1) {
 sum(10)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `NaN`
 - B: `20`
 - C: `ReferenceError`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2858,10 +3386,16 @@ import * as data from './module'
 console.log(data)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ default: function default(), name: "Lydia" }`
 - B: `{ default: function default() }`
 - C: `{ default: "Hello world", name: "Lydia" }`
 - D: Global object of `module.js`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2890,10 +3424,16 @@ const member = new Person('John')
 console.log(typeof member)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"class"`
 - B: `"function"`
 - C: `"object"`
 - D: `"string"`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2923,10 +3463,16 @@ let newList = [1, 2, 3].push(4)
 console.log(newList.push(5))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[1, 2, 3, 4, 5]`
 - B: `[1, 2, 3, 5]`
 - C: `[1, 2, 3, 4]`
 - D: `Error`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2956,10 +3502,16 @@ console.log(giveLydiaPizza.prototype)
 console.log(giveLydiaChocolate.prototype)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ constructor: ...}` `{ constructor: ...}`
 - B: `{}` `{ constructor: ...}`
 - C: `{ constructor: ...}` `{}`
 - D: `{ constructor: ...}` `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -2986,10 +3538,16 @@ for (const [x, y] of Object.entries(person)) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `name` `Lydia` and `age` `21`
 - B: `["name", "Lydia"]` and `["age", 21]`
 - C: `["name", "age"]` and `undefined`
 - D: `Error`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3020,10 +3578,16 @@ function getItems(fruitList, ...args, favoriteFruit) {
 getItems(["banana", "apple"], "pear", "orange")
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `["banana", "apple", "pear", "orange"]`
 - B: `[["banana", "apple"], "pear", "orange"]`
 - C: `["banana", "apple", ["pear"], "orange"]`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3061,10 +3625,16 @@ console.log(nums(4, 2))
 console.log(nums(1, 2))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `a is bigger`, `6` and `b is bigger`, `3`
 - B: `a is bigger`, `undefined` and `b is bigger`, `undefined`
 - C: `undefined` and `undefined`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3106,10 +3676,16 @@ const member = new Person()
 console.log(member.name)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"Lydia"`
 - B: `"Sarah"`
 - C: `Error: cannot redeclare Person`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3134,10 +3710,16 @@ console.log(info)
 console.log(Object.keys(info))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{Symbol('a'): 'b'}` and `["{Symbol('a')"]`
 - B: `{}` and `[]`
 - C: `{ a: "b" }` and `["a"]`
 - D: `{Symbol('a'): 'b'}` and `[]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3166,10 +3748,16 @@ console.log(getList(list))
 console.log(getUser(user))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[1, [2, 3, 4]]` and `undefined`
 - B: `[1, [2, 3, 4]]` and `{ name: "Lydia", age: 21 }`
 - C: `[1, 2, 3, 4]` and `{ name: "Lydia", age: 21 }`
 - D: `Error` and `{ name: "Lydia", age: 21 }`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3201,10 +3789,16 @@ const name = 'Lydia'
 console.log(name())
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `SyntaxError`
 - B: `ReferenceError`
 - C: `TypeError`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3232,10 +3826,16 @@ const output = `${[] && 'Im'}possible!
 You should${'' && `n't`} see a therapist after so much JavaScript lol`
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `possible! You should see a therapist after so much JavaScript lol`
 - B: `Impossible! You should see a therapist after so much JavaScript lol`
 - C: `possible! You shouldn't see a therapist after so much JavaScript lol`
 - D: `Impossible! You shouldn't see a therapist after so much JavaScript lol`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3261,10 +3861,16 @@ const three = ([] || 0 || true)
 console.log(one, two, three)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `false` `null` `[]`
 - B: `null` `""` `true`
 - C: `{}` `""` `[]`
 - D: `null` `null` `true`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3303,10 +3909,16 @@ firstFunction()
 secondFunction()
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `I have resolved!`, `second` and `I have resolved!`, `second`
 - B: `second`, `I have resolved!` and `second`, `I have resolved!`
 - C: `I have resolved!`, `second` and `second`, `I have resolved!`
 - D: `second`, `I have resolved!` and `I have resolved!`, `second`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3342,10 +3954,16 @@ for (let item of set) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `3`, `NaN`, `NaN`
 - B: `3`, `7`, `NaN`
 - C: `3`, `Lydia2`, `[object Object]2`
 - D: `"12"`, `Lydia2`, `[object Object]2`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3371,10 +3989,16 @@ for (let item of set) {
 Promise.resolve(5)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `5`
 - B: `Promise {<pending>: 5}`
 - C: `Promise {<fulfilled>: 5}`
 - D: `Error`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3406,10 +4030,16 @@ const person = { name: 'Lydia' }
 compareMembers(person)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Not the same!`
 - B: `They are the same!`
 - C: `ReferenceError`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3445,10 +4075,16 @@ const colors = ['pink', 'red', 'blue']
 console.log(colorConfig.colors[1])
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `true`
 - B: `false`
 - C: `undefined`
 - D: `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3472,8 +4108,14 @@ JavaScript интерпретирует (или распаковывает) оп
 console.log('❤️' === '❤️')
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `true`
 - B: `false`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3500,10 +4142,16 @@ emojis.slice(1, 2, '✨')
 emojis.splice(1, 2, '✨')
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `All of them`
 - B: `map` `reduce` `slice` `splice`
 - C: `map` `slice` `splice` 
 - D: `splice`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3530,10 +4178,16 @@ info.favoriteFood = '🍝'
 console.log(food)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `['🍕', '🍫', '🥑', '🍔']`
 - B: `['🍝', '🍫', '🥑', '🍔']`
 - C: `['🍝', '🍕', '🍫', '🥑', '🍔']` 
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3557,10 +4211,16 @@ console.log(food)
 JSON.parse()
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Разбирает JSON в значение JavaScript
 - B: Разбирает объект JavaScript в JSON
 - C: Разбирает любое значение JavaScript в JSON
 - D: Разбирает JSON непосредственно в объект JavaScript
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3601,10 +4261,16 @@ function getName() {
 getName()
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Lydia
 - B: Sarah
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3650,10 +4316,16 @@ console.log(one.next().value)
 console.log(two.next().value)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `a` and `a`
 - B: `a` and `undefined`
 - C: `['a', 'b', 'c']` and `a`
 - D: `a` and `['a', 'b', 'c']`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3689,10 +4361,16 @@ console.log(two.next().value) // undefined
 console.log(`${(x => x)('I love')} to program`)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `I love to program`
 - B: `undefined to program`
 - C: `${(x => x)('I love') to program`
 - D: `TypeError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3718,10 +4396,16 @@ let config = {
 config = null
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: обратный вызов `setInterval` не будет вызван
 - B: обратный вызов `setInterval` будет вызван один раз
 - C: обратный вызов `setInterval` будет вызываться каждую секунду
 - D: мы никогда не вызовем `config.alert()`, т.к. `config` равно `null`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3755,10 +4439,16 @@ myMap.get(myFunc)
 myMap.get(() => 'greeting')
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: 1
 - B: 2
 - C: 2 и 3
 - D: Каждый из них
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3795,10 +4485,16 @@ changeAgeAndName()
 console.log(person)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{name: "Sarah", age: 22}`
 - B: `{name: "Sarah", age: 23}`
 - C: `{name: "Lydia", age: 22}`
 - D: `{name: "Lydia", age: 23}`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3824,10 +4520,16 @@ function sumValues(x, y, z) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `sumValues([...1, 2, 3])`
 - B: `sumValues([...[1, 2, 3]])`
 - C: `sumValues(...[1, 2, 3])`
 - D: `sumValues([1, 2, 3])`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3850,10 +4552,16 @@ const list = ["🥳", "🤠", "🥰", "🤪"];
 console.log(list[(num += 1)]);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `🤠`
 - B: `🥰`
 - C: `SyntaxError`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3888,10 +4596,16 @@ console.log(person.getFullName?.());
 console.log(member.getLastName?.());
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `undefined` `undefined` `undefined` `undefined`
 - B: `Mara` `undefined` `Lydia Hallie` `undefined`
 - C: `Mara` `null` `Lydia Hallie` `null`
 - D: `null` `ReferenceError` `null` `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3922,10 +4636,16 @@ if (groceries.indexOf('banana')) {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: We have to buy bananas!
 - B: We don't have to buy bananas
 - C: `undefined`
 - D: `1`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3952,10 +4672,16 @@ const config = {
 console.log(config.language);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `function language(lang) { this.languages.push(lang }`
 - B: `0`
 - C: `[]`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -3978,10 +4704,16 @@ console.log(!typeof name === 'object');
 console.log(!typeof name === 'string');
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `false` `true`
 - B: `true` `false`
 - C: `false` `false`
 - D: `true` `true`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4008,10 +4740,16 @@ const add = x => y => z => {
 add(4)(5)(6);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `4` `5` `6`
 - B: `6` `5` `4`
 - C: `4` `function` `function`
 - D: `undefined` `undefined` `6`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4042,10 +4780,16 @@ async function* range(start, end) {
 })();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Promise {1}` `Promise {2}` `Promise {3}`
 - B: `Promise {<pending>}` `Promise {<pending>}` `Promise {<pending>}`
 - C: `1` `2` `3`
 - D: `undefined` `undefined` `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4069,10 +4813,16 @@ const myFunc = ({ x, y, z }) => {
 myFunc(1, 2, 3);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `1` `2` `3`
 - B: `{1: 1}` `{2: 2}` `{3: 3}`
 - C: `{ 1: undefined }` `undefined` `undefined`
 - D: `undefined` `undefined` `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4106,10 +4856,16 @@ function getFine(speed, amount) {
 console.log(getFine(130, 300))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: The driver drove 130 and has to pay 300
 - B: The driver drove 130 mph and has to pay \$300.00
 - C: The driver drove undefined and has to pay undefined
 - D: The driver drove 130.00 and has to pay 300.00
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4132,10 +4888,16 @@ const spookyItems = ["👻", "🎃", "🕸"];
 console.log(spookyItems);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `["👻", "🎃", "🕸"]`
 - B: `["👻", "🎃", "🕸", "💀"]`
 - C: `["👻", "🎃", "🕸", { item: "💀" }]`
 - D: `["👻", "🎃", "🕸", "[object Object]"]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4162,10 +4924,16 @@ console.log(isNaN(name));
 console.log(isNaN(age));
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `true` `false` `true` `false`
 - B: `true` `false` `false` `false`
 - C: `false` `false` `true` `false`
 - D: `false` `true` `false` `true`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4194,10 +4962,16 @@ function getInfo() {
 getInfo();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `"number"`
 - B: `"string"`
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4227,10 +5001,16 @@ const myPromise = Promise.resolve('Woah some cool data');
 })();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Woah some cool data`
 - B: `Oh finally!`
 - C: `Woah some cool data` `Oh finally!`
 - D: `Oops didn't work` `Oh finally!`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4252,10 +5032,16 @@ const emojis = ['🥑', ['✨', '✨', ['🍕', '🍕']]];
 console.log(emojis.flat(1));
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `['🥑', ['✨', '✨', ['🍕', '🍕']]]`
 - B: `['🥑', '✨', '✨', ['🍕', '🍕']]`
 - C: `['🥑', ['✨', '✨', '🍕', '🍕']]`
 - D: `['🥑', '✨', '✨', '🍕', '🍕']`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4292,10 +5078,16 @@ counterTwo.increment();
 console.log(counterOne.count);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `0`
 - B: `1`
 - C: `2`
 - D: `3`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4339,10 +5131,16 @@ funcOne();
 funcTwo();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Promise! Last line! Promise! Last line! Last line! Promise!`
 - B: `Last line! Timeout! Promise! Last line! Timeout! Promise!`
 - C: `Promise! Last line! Last line! Promise! Timeout! Timeout!`
 - D: `Last line! Promise! Promise! Last line! Timeout! Timeout!`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4380,10 +5178,16 @@ export default function sum(x) {
 import * as sum from './sum';
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `sum(4)`
 - B: `sum.sum(4)`
 - C: `sum.default(4)`
 - D: Нельзя импортировать значения по умолчанию используя `*`, только именованные экспорты
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4440,10 +5244,16 @@ person.name = 'Lydia';
 person.name;
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `Added a new property!`
 - B: `Accessed a property!`
 - C: `Added a new property!` `Accessed a property!`
 - D: В лог ничего не попадёт
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4471,10 +5281,16 @@ const person = { name: 'Lydia Hallie' };
 Object.seal(person);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `person.name = "Evan Bacon"`
 - B: `person.age = 21`
 - C: `delete person.name`
 - D: `Object.assign(person, { age: 21 })`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4503,10 +5319,16 @@ const person = {
 Object.freeze(person);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `person.name = "Evan Bacon"`
 - B: `delete person.address`
 - C: `person.address.street = "101 Main St"`
 - D: `person.pet = { name: "Mara" }`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4535,10 +5357,16 @@ myFunc();
 myFunc(3);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `2` `4` and `3` `6`
 - B: `2` `NaN` and `3` `NaN`
 - C: `2` `Error` and `3` `6`
 - D: `2` `4` and `3` `Error`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4575,10 +5403,16 @@ counter.increment()
 console.log(counter.#number)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `10`
 - B: `11`
 - C: `undefined`
 - D: `SyntaxError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4617,10 +5451,16 @@ obj.next(); // { value: "Paul", done: false }
 obj.next(); // { value: "Lisa", done: false }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `yield getMembers(teams[i].members)`
 - B: `yield* getMembers(teams[i].members)`
 - C: `return getMembers(teams[i].members)`
 - D: `return yield getMembers(teams[i].members)`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4656,10 +5496,16 @@ addHobby('baking', person.hobbies);
 console.log(person.hobbies);
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `["coding"]`
 - B: `["coding", "dancing"]`
 - C: `["coding", "dancing", "baking"]`
 - D: `["coding", "running", "dancing", "baking"]`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4700,10 +5546,16 @@ class Flamingo extends Bird {
 const pet = new Flamingo();
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `I'm pink. 🌸`
 - B: `I'm pink. 🌸` `I'm a bird. 🦢`
 - C: `I'm a bird. 🦢` `I'm pink. 🌸`
 - D: Nothing, we didn't call any method
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4728,10 +5580,16 @@ const emojis = ['🎄', '🎅🏼', '🎁', '⭐'];
 /* 4 */ emojis.length = 0;
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: 1
 - B: 1 и 2
 - C: 3 и 4
 - D: 3
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4756,10 +5614,16 @@ const person = {
 [...person] // ["Lydia Hallie", 21]
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: Ничего, объекты итерируется по умолчанию
 - B: `*[Symbol.iterator]() { for (let x in this) yield* this[x] }`
 - C: `*[Symbol.iterator]() { yield* Object.values(this) }`
 - D: `*[Symbol.iterator]() { for (let x in this) yield this }`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4786,10 +5650,16 @@ nums.forEach(num => {
 console.log(count)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: 1
 - B: 2
 - C: 3
 - D: 4
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4815,10 +5685,16 @@ getFruit()
 getFruit([['🍍'], ['🍊', '🍌']])
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `null`, `undefined`, 🍌
 - B: `[]`, `null`, 🍌
 - C: `[]`, `[]`, 🍌
 - D: `undefined`, `undefined`, 🍌
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4857,10 +5733,16 @@ new Calc().increase()
 console.log(calc.count)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `0`
 - B: `1`
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4899,10 +5781,16 @@ const updatedUser = updateUser({ email: "new@email.com" })
 console.log(updatedUser === user)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `false`
 - B: `true`
 - C: `TypeError`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4928,10 +5816,16 @@ fruit.unshift('🍇')
 console.log(fruit)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `['🍌', '🍊', '🍎']`
 - B: `['🍊', '🍎']`
 - C: `['🍇', '🍊', '🍎']`
 - D: `['🍇', '🍌', '🍊', '🍎']`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4960,10 +5854,16 @@ animals[cat] = { ...cat, name: "Sara" }
 console.log(animals[dog])
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ emoji: "🐶", name: "Mara" }`
 - B: `{ emoji: "🐈", name: "Sara" }`
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -4997,10 +5897,16 @@ user.updateEmail("new@email.com")
 console.log(user.email)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `my@email.com`
 - B: `new@email.com`
 - C: `undefined`
 - D: `ReferenceError`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -5033,10 +5939,16 @@ runPromises()
 	.catch(err => console.log(err))
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `[['First', 'Second'], ['Fourth']]`
 - B: `[['First', 'Second'], ['Third', 'Fourth']]`
 - C: `[['First', 'Second']]`
 - D: `'Third'`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -5062,10 +5974,16 @@ Object[method](keys.map((_, i) => {
 })) // { name: "Lydia", age: 22 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `entries`
 - B: `values`
 - C: `fromEntries`
 - D: `forEach`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -5098,10 +6016,16 @@ const member = createMember({ email: "my@email.com" })
 console.log(member)
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `{ email: "my@email.com", address: null }`
 - B: `{ email: "my@email.com" }`
 - C: `{ email: "my@email.com", address: {} }`
 - D: `{ email: "my@email.com", address: undefined }`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
@@ -5128,10 +6052,16 @@ if (!typeof randomValue === "string") {
 }
 ```
 
+<details><summary><b>Варианты ответов</b></summary>
+<p>
+
 - A: `It's not a string!`
 - B: `Yay it's a string!`
 - C: `TypeError`
 - D: `undefined`
+
+</p>
+</details>
 
 <details><summary><b>Ответ</b></summary>
 <p>
